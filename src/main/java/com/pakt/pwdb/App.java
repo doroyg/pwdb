@@ -15,7 +15,7 @@ public class App extends Application {
         Database.init();
         FXMLLoader fxmlLoader = new FXMLLoader(App.class.getResource("app-view.fxml"));
         var scene = new Scene(fxmlLoader.load());
-        stage.setTitle("com.pakt.pwdb");
+        stage.setTitle("pwdb");
         stage.setScene(scene);
         stage.setResizable(false);
         stage.show();
