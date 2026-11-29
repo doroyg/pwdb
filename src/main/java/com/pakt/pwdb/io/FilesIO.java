@@ -13,7 +13,7 @@ import java.util.Set;
 public class FilesIO {
 
     public static final String DB_FILE_LOC =
-            System.getProperty("user.home") + FileSystems.getDefault().getSeparator() + "pwdb.pakt";
+            System.getProperty("user.home") + FileSystems.getDefault().getSeparator() + "pwdb.pkt";
 
     public static void createDatabaseFile() {
         var path = Paths.get(DB_FILE_LOC);
